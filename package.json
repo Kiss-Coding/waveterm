@@ -72,7 +72,7 @@
         "prettier-plugin-jsdoc": "^1.5.0",
         "prettier-plugin-organize-imports": "^4.3.0",
         "sass": "1.91.0",
-        "storybook": "^8.6.14",
+        "storybook": "^8.6.15",
         "storybook-dark-mode": "^4.0.2",
         "tailwindcss": "^4.1.16",
         "tailwindcss-animate": "^1.0.7",
